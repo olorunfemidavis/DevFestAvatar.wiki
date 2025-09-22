@@ -41,6 +41,7 @@ The frontend sends your avatar image to the backend, which processes it using Ge
 ## 📚 Documentation & Wiki
 
 ### Key Wiki Pages:
+- [Change Log](https://github.com/olorunfemidavis/DevFestAvatar/wiki/Change-Log)
 - [Project Contributors](https://github.com/olorunfemidavis/DevFestAvatar/wiki/Project-Contributors)
 - [Chapter Variants](https://github.com/olorunfemidavis/DevFestAvatar/wiki/Chapter-Variants)
 - [2025 Event](https://github.com/olorunfemidavis/DevFestAvatar/wiki/2025)
