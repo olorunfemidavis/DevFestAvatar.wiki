@@ -10,6 +10,11 @@ Easily select colors, upload images, and generate unique avatars for your chapte
 
 ---
 
+## 🤖 Prompt Engineering With Gemini
+[Read the Blog Post](https://olorunfemidavis.com/posts/tech/prompt-engineering-gemini-devfest-avatar/)
+
+---
+
 ## ✨ Features
 
 - **Avatar Creation:** Build and customize avatars with various assets and color options.
