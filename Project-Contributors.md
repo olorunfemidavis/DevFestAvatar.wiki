@@ -28,3 +28,4 @@ DevFestAvatar has been shaped by community contributions over several DevFest se
 
 - [David Oluwabusayo](https://github.com/stont)
 - [Babatunde Lamidi](https://github.com/babatundelmd)
+

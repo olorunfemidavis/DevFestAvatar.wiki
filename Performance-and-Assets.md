@@ -19,3 +19,4 @@ Source mappings, generation notes, and prompt records should stay outside the pu
 ## Image Format Guidance
 
 WebP is the preferred bundled format for generated starter portraits because it gives a strong quality-to-size balance across modern browsers. JPG can still be useful for generated source review or archival workflows, but bundled app assets should be optimized before release.
+

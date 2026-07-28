@@ -27,3 +27,4 @@ The implementation is split under `functions/gemini/`:
 The generated image should feel like a polished DevFest attendee portrait, not a generic profile picture. It should retain the subject, add culturally grounded environment cues when appropriate, and keep event-badge details clean.
 
 For badge text, prefer either a clear `DevFest 2026` mark or no readable text at all. Avoid fake names, fake roles, random microtext, and especially stale year text.
+

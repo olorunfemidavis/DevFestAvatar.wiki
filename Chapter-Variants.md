@@ -15,3 +15,4 @@ When adapting the tool for a chapter:
 - Preserve the DevFest identity and avoid over-customizing the core experience.
 - Update event year, city/chapter wording, share text, Open Graph metadata, and frame artwork together.
 - Test the result on mobile before publishing.
+

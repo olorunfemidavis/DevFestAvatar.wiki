@@ -48,3 +48,4 @@ This wiki page summarizes notable project milestones. The main repository `CHANG
 
 - Initial Firebase-hosted version.
 - Added sharing, privacy information, and large-image download fixes.
+

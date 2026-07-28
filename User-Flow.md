@@ -19,3 +19,4 @@ The preview gives users enough crop control to position faces well inside the fr
 ## Ready State
 
 After generation, the ready panel presents the final avatar and sharing actions. The share actions should remain secondary to the generated image: users should be able to confirm the result visually before sharing it.
+

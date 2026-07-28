@@ -29,3 +29,4 @@ Firebase Hosting serves the static app. Firebase Functions provide the Gemini im
 ## Runtime Principle
 
 Keep the default avatar flow client-side and lightweight. Use backend processing only when the user explicitly chooses an AI image-editing path.
+

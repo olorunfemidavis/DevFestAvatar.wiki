@@ -37,3 +37,4 @@ Core colors:
 - Black 02: `#1e1e1e`
 
 Halftones and pastels are useful for softer accents, hover states, and badge-inspired details.
+

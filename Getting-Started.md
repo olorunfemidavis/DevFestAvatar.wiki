@@ -44,3 +44,4 @@ For JavaScript-only edits, at minimum run syntax checks on changed files:
 node --check public/js/site.js
 node --check functions/gemini.js
 ```
+
