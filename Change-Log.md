@@ -1,24 +1,56 @@
 ﻿# Change Log
 
-This wiki page summarizes notable project milestones. The main repository `CHANGELOG.md` remains the source for current release details.
+This wiki page summarizes notable DevFestAvatar milestones and mirrors the main application changelog at a narrative level. The repository `CHANGELOG.md` remains the source of truth for implementation-level release details.
 
 ## 2026
 
-- Updated the app for DevFest 2026.
-- Redesigned the creator around a DevFest print-artifact visual system.
-- Simplified the first screen so users start with the creator flow instead of a marketing header.
-- Improved mobile cropper visibility and responsive behavior.
+### Current 2026 Work
+
+- Preserved uploaded image aspect ratio and canvas shape in Gemini edits so users can decide the final crop in the app.
+- Added dynamic Gemini output sizing based on uploaded image dimensions, capped at `1K` for cost and response-size control.
+- Expanded the Gemini background inspiration pool to 82 sanitized, background-only cultural scene descriptions.
+- Reset Cropme image state and initial fit scale whenever a new image is loaded, so small and large uploads start centered in the preview.
+- Added a 2026 campaign screenshot to the wiki.
+
+### 2026.1.2
+
+- Fixed the deployed Gemini image function by deploying the current Interactions API implementation to production.
+- Synced the deployed function environment with a working `GEMINI_API_KEY`.
+- Verified the production `/gemini-image` endpoint returns generated JPEG output.
+- Updated `firebase-functions` to resolve the Cloud Build peer dependency conflict with `firebase-admin`.
+
+### 2026.1.1
+
+- Replaced older bundled JPG starter avatars with 82 anonymized 500x500 WebP assets.
+- Reduced bundled starter-avatar asset weight and added Firebase Hosting cache headers for `/images/assets/**`.
+- Split Gemini image generation into focused backend modules for config, validation, background loading, prompt text, API response handling, and image-size selection.
+- Updated Gemini image generation request handling to use the current Interactions-style request shape while preserving the frontend response contract.
+- Removed unused legacy assets and older sample JPG starter avatars.
+
+### 2026 Redesign
+
+- Reworked the landing experience into a focused DevFest Avatar Creator interface.
+- Removed the large header/hero row so the page starts with the actual creator flow.
+- Introduced a print-artifact inspired layout using DevFest 2026 brand colors, signage borders, agenda-style steps, and responsive panels.
+- Added light and dark theme support using the DevFest palette and existing system color preference.
+- Improved mobile and desktop responsiveness, including tighter mobile workflow steps and no horizontal overflow on tested viewport sizes.
+- Improved mobile Cropme slider visibility with a clearer rail and larger thumb for touch devices.
+- Hid frame choices on initial page load and reveal them only after a user uploads a photo.
+- Replaced the old open-source badge image with an inline GitHub icon and text link.
 - Added an in-house privacy page.
+- Disabled Firebase usage writes on localhost/development hosts by default while preserving testing overrides.
+- Prevented bundled sample-image downloads from incrementing created-avatar or frame-usage counters.
 - Improved iOS generated-preview reliability by using Blob URLs.
-- Normalized HEIC/HEIF upload handling, including uppercase file extensions.
-- Reworked Gemini image editing into smaller backend modules.
-- Optimized bundled starter portraits to anonymized WebP assets.
+- Improved processing overlay contrast and loading affordance in dark mode.
+- Normalized HEIC/HEIF upload detection and conversion, including uppercase file extensions.
+- Lazy-loaded the HEIC/HEIF converter only when needed.
 
 ## 2025
 
 - Added HEIC/HEIF support.
 - Added Gemini image editing through Firebase Hosting and Functions.
 - Added more default templates and sample images.
+- Introduced culturally inspired generated avatar scenes as part of the visual direction.
 - Improved mobile responsiveness, branding, and social sharing content.
 - Added promotional archive material to the project documentation.
 
@@ -48,4 +80,4 @@ This wiki page summarizes notable project milestones. The main repository `CHANG
 
 - Initial Firebase-hosted version.
 - Added sharing, privacy information, and large-image download fixes.
-
+- More than 2,000 images were generated within 24 hours of the official GDG announcement.
