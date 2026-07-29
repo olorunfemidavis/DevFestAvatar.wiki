@@ -1,6 +1,13 @@
 ﻿# DevFestAvatar
 
 - [Home](Home)
+- [Origin Story](Origin-Story)
+- [2025 Impact](2025)
+- [2026 Campaign](2026)
+- [Promo Archive](Promo-Archive)
+
+## Product Docs
+
 - [Getting Started](Getting-Started)
 - [User Flow](User-Flow)
 - [Design and Brand](Design-and-Brand)
@@ -18,5 +25,4 @@
 - [2021](2021)
 - [2020](2020)
 - [2019](2019)
-- [Promo Archive](Promo-Archive)
 
