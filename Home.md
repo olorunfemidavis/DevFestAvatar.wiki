@@ -7,7 +7,7 @@ The main repository stays focused on source code and release-critical notes. Thi
 ## Quick Links
 
 - Live app: https://devfestavatar.web.app
-- Google short link: [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar)
+- Project short link: [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar)
 - Source repository: https://github.com/olorunfemidavis/DevFestAvatar
 - Origin story: [Developer Story](Origin-Story)
 - Promo archive: [Public Promo References](Promo-Archive)
@@ -17,7 +17,7 @@ The main repository stays focused on source code and release-critical notes. Thi
 
 DevFestAvatar started in 2019 from a very practical community problem: official DevFest photo filters existed, but applying them required design software and manual designer time. The first version turned that repeated task into a simple web flow anyone could use: upload a photo, choose a frame, and download the result.
 
-The tool was built quickly, tested with community members, deployed to Firebase, and then promoted through GDG channels. Google also created the short link [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar) for the product. More than 2,000 images were generated within 24 hours of the official GDG announcement.
+The tool was built quickly, tested with community members, deployed to Firebase, and then promoted through GDG channels. The project short link [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar) also made the tool easier to share. More than 2,000 images were generated within 24 hours of the official GDG announcement.
 
 Read the fuller background in [Origin Story](Origin-Story).
 
@@ -63,4 +63,5 @@ Gemini image editing became one of the campaign highlights, accounting for thous
 - [2020](2020)
 - [2019](2019)
 - [Promo Archive](Promo-Archive)
+
 

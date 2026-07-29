@@ -31,7 +31,7 @@ The app was then deployed to Firebase and prepared for broader use.
 
 The public launch was not only a technical step. It also required confidence. The story includes a moment at GDG Summit Accra where a talk about impostor syndrome helped reframe the project around the real objective: solving a problem for many people.
 
-After feedback from organizers and minor performance improvements, the tool was announced through the official GDG Twitter channel. Google also created the short link [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar) for the product. More than 2,000 images were generated within 24 hours of that announcement.
+After feedback from organizers and minor performance improvements, the tool was announced through the official GDG Twitter channel. The project short link [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar) also made the tool easier to share. More than 2,000 images were generated within 24 hours of that announcement.
 
 ## Why It Matters
 
@@ -45,5 +45,6 @@ The long-running lesson remains the same for later versions: keep the tool simpl
 - [2025 Campaign](2025)
 - [2026 Campaign](2026)
 - [Promo Archive](Promo-Archive)
+
 
 
