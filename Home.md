@@ -40,6 +40,7 @@ Gemini image editing became one of the campaign highlights, accounting for thous
 - Campaign history from 2019 through the current 2026 version.
 - Public promotional references and community visibility.
 - DevFest-inspired visual direction and brand choices.
+- Cultural visual inspiration across the 2025 and 2026 avatar assets.
 - Gemini image editing behavior, prompt philosophy, and cost/quality tradeoffs.
 - Performance decisions that keep the app usable on mobile devices and low-resolution screens.
 
@@ -48,6 +49,7 @@ Gemini image editing became one of the campaign highlights, accounting for thous
 - [Getting Started](Getting-Started)
 - [User Flow](User-Flow)
 - [Design and Brand](Design-and-Brand)
+- [Cultural Visual Inspiration](Cultural-Visual-Inspiration)
 - [Technical Architecture](Technical-Architecture)
 - [Gemini Image Editing](Gemini-Image-Editing)
 - [Performance and Assets](Performance-and-Assets)
@@ -63,5 +65,3 @@ Gemini image editing became one of the campaign highlights, accounting for thous
 - [2020](2020)
 - [2019](2019)
 - [Promo Archive](Promo-Archive)
-
-
