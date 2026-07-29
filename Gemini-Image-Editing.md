@@ -32,12 +32,6 @@ The generated image should feel like a polished DevFest attendee portrait, not a
 
 The prompt asks Gemini to preserve the uploaded image's original aspect ratio, orientation, canvas shape, and overall framing. It should not crop, zoom, pad, stretch, rotate, square, or recompose the source image. The user should decide the final crop inside the app.
 
-## Cultural Background Guidance
-
-Cultural background prompts are used as environmental inspiration only. They should not change the user's identity, assign ethnicity, or turn the portrait into a costume scene. Backgrounds should remain respectful, contemporary, and secondary to the person.
-
-See [Cultural Visual Inspiration](Cultural-Visual-Inspiration) for the broader design rationale.
-
 ## Background Selection
 
 Background inspiration is chosen randomly for each Gemini request. This gives generated images variety while keeping the person as the main subject. Background cues should be secondary, not a busy wallpaper behind the face.
@@ -53,4 +47,3 @@ This gives better quality than always forcing `512`, while avoiding automatic `2
 For badge text, prefer either a clean DevFest event mark or no readable text at all. Avoid fake names, fake roles, random microtext, and especially stale year text.
 
 The generated image should not create Google logos, DevFest wordmarks, arbitrary year text, or other brand marks that the user did not provide.
-

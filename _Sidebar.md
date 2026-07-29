@@ -5,7 +5,6 @@
 - [2025 Impact](2025)
 - [2026 Campaign](2026)
 - [Promo Archive](Promo-Archive)
-- [Cultural Visual Inspiration](Cultural-Visual-Inspiration)
 
 ## Product Docs
 
@@ -26,5 +25,4 @@
 - [2021](2021)
 - [2020](2020)
 - [2019](2019)
-
 
