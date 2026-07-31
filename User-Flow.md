@@ -1,4 +1,4 @@
-﻿# User Flow
+# User Flow
 
 The core product flow is intentionally simple:
 
@@ -6,7 +6,7 @@ The core product flow is intentionally simple:
 2. Pick a DevFest frame.
 3. Download or share the generated avatar.
 
-Frame selection starts the download flow automatically. This keeps the experience quick for event attendees who may be creating an avatar from a phone during a community campaign.
+Frame selection generates the merged avatar preview and smoothly scrolls the viewport to focus on the Ready panel. Users can inspect the generated avatar and choose when to download or share.
 
 ## Initial State
 
@@ -18,5 +18,5 @@ The preview gives users enough crop control to position faces well inside the fr
 
 ## Ready State
 
-After generation, the ready panel presents the final avatar and sharing actions. The share actions should remain secondary to the generated image: users should be able to confirm the result visually before sharing it.
+After generation, the ready panel presents the final avatar preview and action buttons. The Download button is highlighted as the primary action (styled in Google Blue for dark mode and pastel blue for light mode), while social sharing and caption copying buttons provide secondary actions. The viewport automatically scrolls to focus on the ready panel so mobile users see the result immediately without manual scrolling.
 

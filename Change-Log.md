@@ -13,6 +13,10 @@ This wiki page summarizes notable DevFestAvatar milestones and mirrors the main 
 
 ### Current 2026 Work
 
+- Disabled automatic downloads on frame selection; users now preview the avatar and click Download when ready.
+- Added smooth viewport scrolling to automatically focus on the Ready panel after frame generation, improving mobile usability.
+- Redesigned the Ready panel action buttons: elevated Download as the primary CTA (Google Blue in dark theme) and styled secondary share buttons to eliminate high-glare white pills.
+- Added path-scoped `database.rules.json` to lock down Firebase Realtime Database usage counters.
 - Preserved uploaded image aspect ratio and canvas shape in Gemini edits so users can decide the final crop in the app.
 - Added dynamic Gemini output sizing based on uploaded image dimensions, capped at `1K` for cost and response-size control.
 - Expanded the Gemini background inspiration pool to 82 sanitized, background-only cultural scene descriptions.
