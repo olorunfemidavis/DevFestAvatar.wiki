@@ -28,7 +28,17 @@ Generated avatar previews use stable Blob URLs to ensure reliable rendering on m
 
 ## Firebase
 
-Firebase Hosting serves the static app. Firebase Functions provide the Gemini image-edit endpoint and keep API keys away from the browser.
+Firebase Hosting serves the static app. Firebase Realtime Database manages usage counter transactions under `database.rules.json`. Firebase Functions provide the Gemini image-edit endpoint and keep API keys away from the browser.
+
+## Realtime Database Security Rules
+
+Security rules are checked into version control in `database.rules.json` and deployed via `firebase deploy --only database`.
+
+The rules ensure:
+- Global public read (`.read: true`) for stats display across active and historical campaign years.
+- Historical campaign protection (`$year >= '2026'`), locking `2025` data as read-only.
+- Path-scoped writes restricted exclusively to numeric counters (`siteVisits`, `imageUploads`, `totalImages`, `colors/$color`).
+- Type safety (`newData.isNumber()`) and non-decreasing monotonic increment constraints (`newData.val() >= data.val()`).
 
 ## Runtime Principle
 
