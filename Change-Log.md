@@ -4,6 +4,15 @@ This wiki page summarizes notable DevFestAvatar milestones and mirrors the main 
 
 ## 2026
 
+### 2026.1.4
+
+- Disabled automatic downloads on frame selection; users now preview the generated avatar and manually click Download when ready.
+- Added smooth viewport scrolling to automatically focus on the Ready panel after frame generation, dramatically improving mobile usability.
+- Optimized the mobile frame style picker into a compact 2-column grid, spanning Gemini AI Edit as a full-width featured row to reduce vertical scroll height by 50%.
+- Redesigned Ready panel action buttons: elevated Download as the primary CTA (Google Blue in dark theme) and styled secondary share buttons to eliminate high-glare white pills.
+- Updated Step 2 title to "Pick a color" across all 12 supported GDG languages.
+- Added path-scoped `database.rules.json` and deployed security rules for Firebase Realtime Database usage counters.
+
 ### 2026.1.3
 
 - Added comprehensive multi-language localization (i18n) supporting 12 strategic GDG languages: English (`en`), Spanish (`es`), French (`fr`), Portuguese (`pt`), Yoruba (`yo`), German (`de`), Turkish (`tr`), Arabic (`ar` with RTL support), Hindi (`hi`), Japanese (`ja`), Korean (`ko`), and Swahili (`sw`).
