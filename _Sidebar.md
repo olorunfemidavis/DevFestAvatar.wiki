@@ -1,4 +1,4 @@
-﻿# DevFestAvatar
+# DevFestAvatar
 
 - [Home](Home)
 - [Origin Story](Origin-Story)
@@ -19,6 +19,20 @@
 - [Project Contributors](Project-Contributors)
 - [Change Log](Change-Log)
 
+## Languages
+
+- [English](Home)
+- [Español](Home-es)
+- [Français](Home-fr)
+- [Português](Home-pt)
+- [Èdè Yorùbá](Home-yo)
+- [Deutsch](Home-de)
+- [Türkçe](Home-tr)
+- [العربية](Home-ar)
+- [हिन्दी](Home-hi)
+- [日本語](Home-ja)
+- [Kiswahili](Home-sw)
+
 ## Campaign Archive
 
 - [2026](2026)
@@ -26,5 +40,3 @@
 - [2021](2021)
 - [2020](2020)
 - [2019](2019)
-
-
