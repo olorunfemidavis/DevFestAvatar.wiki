@@ -1,8 +1,15 @@
-﻿# Change Log
+# Change Log
 
 This wiki page summarizes notable DevFestAvatar milestones and mirrors the main application changelog at a narrative level. The repository `CHANGELOG.md` remains the source of truth for implementation-level release details.
 
 ## 2026
+
+### 2026.1.3
+
+- Added comprehensive multi-language localization (i18n) supporting 12 strategic GDG languages: English (`en`), Spanish (`es`), French (`fr`), Portuguese (`pt`), Yoruba (`yo`), German (`de`), Turkish (`tr`), Arabic (`ar` with RTL support), Hindi (`hi`), Japanese (`ja`), Korean (`ko`), and Swahili (`sw`).
+- Added browser language autodetection, URL language overrides (`?lang=yo`), `localStorage` persistence, and a footer language selector dropdown.
+- Localized all UI headings, step cards, style picker badge descriptions, upload buttons, share captions, and community count stat lines across `index.html` and `privacy.html`.
+- Refined dark theme styling for step cards and footer language selector to maintain high contrast and visual alignment across light and dark modes.
 
 ### Current 2026 Work
 

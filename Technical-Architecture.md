@@ -1,4 +1,4 @@
-﻿# Technical Architecture
+# Technical Architecture
 
 DevFestAvatar is mostly a static frontend with a small Firebase backend.
 
@@ -18,9 +18,13 @@ Styles are split by concern so the app does not depend on one large stylesheet:
 
 ## JavaScript
 
-The browser scripts handle upload, HEIC/HEIF conversion, crop interaction, frame selection, download, sharing, and frontend state.
+The browser scripts handle upload, HEIC/HEIF conversion, crop interaction, frame selection, download, sharing, and frontend state:
 
-Generated avatar previews should use stable Blob URLs where possible, because mobile WebKit browsers can be less reliable with large data URLs.
+- `i18n.js`: Client-side localization engine supporting 12 strategic GDG languages (`en`, `es`, `fr`, `pt`, `yo`, `de`, `tr`, `ar`, `hi`, `ja`, `ko`, `sw`), browser autodetection, URL overrides (`?lang=yo`), `localStorage` persistence, DOM binding (`data-i18n`), string parameter interpolation, and dynamic RTL direction switching for Arabic (`ar`).
+- `site.js`: Core app controller managing image crop binding, frame styling, Firebase counter listeners, and language change event listeners.
+- `social.js`: Social sharing and localized clipboard text helpers.
+
+Generated avatar previews use stable Blob URLs to ensure reliable rendering on mobile WebKit browsers.
 
 ## Firebase
 
