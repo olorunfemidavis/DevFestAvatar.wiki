@@ -4,6 +4,12 @@ This wiki page summarizes notable DevFestAvatar milestones and mirrors the main 
 
 ## 2026
 
+### Current 2026 Work
+
+- Added live Gemini Interactions API healthcheck endpoint (`GET /gemini-status`) in Firebase Functions to test API key validity and quota availability in real time.
+- Integrated dynamic UI auto-hiding: the **Gemini AI Edit** button automatically hides from the UI if Gemini credentials are missing, invalid, or over quota.
+- Optimized status checks for zero initial page load impact using `sessionStorage` caching (5-minute TTL), a 2.5s timeout guard, and non-blocking `requestIdleCallback` background execution.
+
 ### 2026.1.4
 
 - Disabled automatic downloads on frame selection; users now preview the generated avatar and manually click Download when ready.
