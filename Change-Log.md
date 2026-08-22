@@ -4,11 +4,18 @@ This wiki page summarizes notable DevFestAvatar milestones and mirrors the main 
 
 ## 2026
 
-### Current 2026 Work
+### 2026.1.5
 
-- Added live Gemini Interactions API healthcheck endpoint (`GET /gemini-status`) in Firebase Functions to test API key validity and quota availability in real time.
+- Added interactive Google-colored rotating neon border animations around active sections based on user progress (Step 1: Upload, Step 2: Crop/Color, Step 3: Ready).
+- Redesigned mobile button layout into a 2-column grid for social buttons (stretching to 50% width each) with a full-width download button below.
+- Resolved a CSS specificity bug that caused the "Your avatar is ready" panel to show up by default on page load.
+- Restored the footer back to its original clean, static borders.
+
+### 2026.1.4-api
+
+- Added live Gemini Interactions API healthcheck endpoint (GET /gemini-status) in Firebase Functions to test API key validity and quota availability in real time.
 - Integrated dynamic UI auto-hiding: the **Gemini AI Edit** button automatically hides from the UI if Gemini credentials are missing, invalid, or over quota.
-- Optimized status checks for zero initial page load impact using `sessionStorage` caching (5-minute TTL), a 2.5s timeout guard, and non-blocking `requestIdleCallback` background execution.
+- Optimized status checks for zero initial page load impact using sessionStorage caching (5-minute TTL), a 2.5s timeout guard, and non-blocking equestIdleCallback background execution.
 
 ### 2026.1.4
 
