@@ -16,6 +16,23 @@ DevFestAvatar jẹ́ olùṣèdá àwòrán prófílì fún àwọn ara àgbègb
 
 DevFestAvatar bẹ̀rẹ̀ ní ọdún 2019 pẹ̀lú ìṣòro àwọn ara àgbègbè: àwọn fírẹ́ẹ̀mù wà ṣùgbọ́n lílo wọn ń gba àkókò àti ẹ̀rọ àwòrán. Àyẹ̀wò àkọ́kọ́ yí i sí wẹ́ẹ̀bù rọrùn: tẹ àwòrán, mu fírẹ́ẹ̀mù, gba síbẹ̀. Ní àkókò kárùn-ún-le-logún ti GDG fi le lẹ̀, a ṣe àwòrán tó ju 2,000 lọ.
 
+## Àbájáde 2026
+
+Àtẹ̀jáde 2026 yára sí i, ó sì ń ṣiṣẹ́ ní èdè 12, ṣùgbọ́n àwọn ènìyàn tó lò ó kéré gan-an sí ti 2025.
+
+| Ìwọ̀n | 2025 | 2026 |
+| --- | ---: | ---: |
+| Àpapọ̀ Àwòrán Tí A Ṣẹ̀dá | 14,071 | 687 |
+| Ìbẹ̀wò Sí Ojú-Òpó | 8,314 | 1,237 |
+| Fọ́tò Tí A Gbé Wọlé | 5,975 | 297 |
+| Àwòrán AI Gemini Tí A Ṣe | 3,351 | 148 |
+
+Àwọn iye 2026 bẹ̀rẹ̀ láti ìgbà tí àtúnkọ náà jáde ní ìparí Oṣù Keje títí di ọjọ́ 24 Oṣù Kejìlá 2026.
+
+Nínú àyẹ̀wò lórí àfarawé fóònù tó lọ́ra, ojú-ewé náà ṣí ní ìṣẹ́jú-àáyá 1.5, ní ìfiwéra pẹ̀lú ìṣẹ́jú-àáyá 5.3 ní 2025.
+
+Àlàyé síwájú sí i (ní èdè Gẹ̀ẹ́sì): [2026 Impact](2026-Impact)
+
 ## Àwọn Àkọsílẹ̀
 
 - [Getting Started](Getting-Started)

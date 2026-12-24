@@ -16,6 +16,23 @@ DevFestAvatar ni mtengenezaji mwepesi wa picha za profaili kwa ajili ya jamii za
 
 DevFestAvatar ilianza mwaka wa 2019 kutokana na hitaji la jamii. Zaidi ya picha 2,000 zilitengenezwa ndani ya saa 24 za tangazo rasmi la GDG.
 
+## Matokeo ya 2026
+
+Toleo la 2026 lina kasi zaidi na linafanya kazi katika lugha 12, lakini liliwafikia watu wachache sana kuliko la 2025.
+
+| Kipimo | 2025 | 2026 |
+| --- | ---: | ---: |
+| Picha zilizotengenezwa | 14,071 | 687 |
+| Ziara za tovuti | 8,314 | 1,237 |
+| Picha zilizopakiwa | 5,975 | 297 |
+| Avatar zilizotengenezwa kwa Gemini AI | 3,351 | 148 |
+
+Takwimu za 2026 zinaanzia uzinduzi mpya mwishoni mwa Julai hadi tarehe 24 Desemba 2026.
+
+Katika jaribio la maabara lililoiga simu yenye kasi ndogo, ukurasa ulifunguka kwa sekunde 1.5, ikilinganishwa na sekunde 5.3 mwaka 2025.
+
+Maelezo zaidi (kwa Kiingereza): [2026 Impact](2026-Impact)
+
 ## Nyaraka
 
 - [Getting Started](Getting-Started)

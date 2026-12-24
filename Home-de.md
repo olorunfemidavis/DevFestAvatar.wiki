@@ -16,6 +16,23 @@ DevFestAvatar ist ein leichtgewichtiger Profilbild-Ersteller für DevFest-Commun
 
 DevFestAvatar begann 2019 aus einem praktischen Community-Problem: Es gab offizielle DevFest-Fotofilter, aber deren Anwendung erforderte Grafiksoftware. Die erste Version verwandelte diese Aufgabe in einen einfachen Web-Flow. Über 2.000 Bilder wurden innerhalb von 24 Stunden nach der Ankündigung erstellt.
 
+## Wirkung 2026
+
+Die Version 2026 ist schneller und in 12 Sprachen verfügbar, hat aber deutlich weniger Menschen erreicht als 2025.
+
+| Kennzahl | 2025 | 2026 |
+| --- | ---: | ---: |
+| Erstellte Bilder | 14.071 | 687 |
+| Website-Besuche | 8.314 | 1.237 |
+| Hochgeladene Fotos | 5.975 | 297 |
+| Mit Gemini AI erstellte Avatare | 3.351 | 148 |
+
+Die Zahlen für 2026 reichen vom Neustart Ende Juli bis zum 24. Dezember 2026.
+
+In einem Labortest mit einem simulierten langsamen Smartphone lud die Seite in 1,5 Sekunden, 2025 waren es 5,3 Sekunden.
+
+Mehr Details (auf Englisch): [2026 Impact](2026-Impact)
+
 ## Dokumentation
 
 - [Getting Started](Getting-Started)
