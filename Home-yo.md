@@ -1,20 +1,20 @@
 # Wiki DevFestAvatar (Èdè Yorùbá)
 
-**Kà á ní àwọn èdè míràn:**  
+**Kà á ní èdè mìíràn:**  
 [English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
-DevFestAvatar jẹ́ olùṣèdá àwòrán prófílì fún àwọn ara àgbègbè DevFest. Ó ń ràn àwọn alántẹ́ lọ́wọ́ láti tẹ àwòrán síbẹ̀, mu fírẹ́ẹ̀mù DevFest, àti gba àwòrán prófílì náà síbẹ̀ tàbí pín in ní àìní láti tẹ ohun kankan síbẹ̀.
+DevFestAvatar jẹ́ ohun èlò tó rọrùn fún ṣíṣe àwòrán prófáìlì fún àwùjọ DevFest. Ó ń ran àwọn tó ń lọ sí DevFest lọ́wọ́ láti gbé fọ́tò wọlé, yan férémù DevFest, kí wọ́n sì gba àwòrán tó ti parí sílẹ̀ tàbí pín in, láìfi ohun èlò kankan sórí ẹ̀rọ wọn.
 
-## Àwọn Ìsopọ̀ Kánkán
+## Àwọn Ìjápọ̀ Pàtàkì
 
-- Wẹ́ẹ̀bù lórí ẹ̀rọ: https://devfestavatar.web.app
-- Ìsopọ̀ kúrú: [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar)
-- Ìpamọ́ lórí GitHub: https://github.com/olorunfemidavis/DevFestAvatar
-- Ìtàn Bẹ̀rẹ̀: [Developer Story](Origin-Story)
+- Ohun èlò náà: https://devfestavatar.web.app
+- Ìjápọ̀ kúkúrú: [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar)
+- Kóòdù: https://github.com/olorunfemidavis/DevFestAvatar
+- Bí ó ṣe bẹ̀rẹ̀: [Developer Story](Origin-Story)
 
-## Ìtàn Bẹ̀rẹ̀
+## Bí Ó Ṣe Bẹ̀rẹ̀
 
-DevFestAvatar bẹ̀rẹ̀ ní ọdún 2019 pẹ̀lú ìṣòro àwọn ara àgbègbè: àwọn fírẹ́ẹ̀mù wà ṣùgbọ́n lílo wọn ń gba àkókò àti ẹ̀rọ àwòrán. Àyẹ̀wò àkọ́kọ́ yí i sí wẹ́ẹ̀bù rọrùn: tẹ àwòrán, mu fírẹ́ẹ̀mù, gba síbẹ̀. Ní àkókò kárùn-ún-le-logún ti GDG fi le lẹ̀, a ṣe àwòrán tó ju 2,000 lọ.
+DevFestAvatar bẹ̀rẹ̀ ní ọdún 2019 láti yanjú ìṣòro kan nínú àwùjọ wa. Férémù DevFest wà fún fọ́tò, ṣùgbọ́n lílò wọn nílò ohun èlò ìṣàtúnṣe àwòrán àti àkókò ẹni tó mọ̀ ọ́n lò. Àtẹ̀jáde àkọ́kọ́ sọ iṣẹ́ yìí di ìgbésẹ̀ mẹ́ta tí ẹnikẹ́ni lè ṣe lórí ayélujára: gbé fọ́tò wọlé, yan férémù, kí o sì gba àwòrán náà sílẹ̀. Láàárín wákàtí 24 lẹ́yìn tí GDG kéde rẹ̀, àwọn ènìyàn ti ṣẹ̀dá àwòrán tó ju 2,000 lọ.
 
 ## Àbájáde 2026
 
