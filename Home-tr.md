@@ -1,7 +1,7 @@
 # DevFestAvatar Wiki (Türkçe)
 
 **Diğer dillerde oku:**  
-[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [Kiswahili](Home-sw)
+[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
 DevFestAvatar, DevFest toplulukları için geliştirilmiş hafif bir profil resmi oluşturucudur. Katılımcıların fotoğraf yüklemesine, bir DevFest çerçevesi seçmesine ve profil resmini indirmesine veya paylaşmasına olanak tanır.
 

@@ -1,7 +1,7 @@
 # Wiki DevFestAvatar (Èdè Yorùbá)
 
 **Kà á ní àwọn èdè míràn:**  
-[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [Kiswahili](Home-sw)
+[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
 DevFestAvatar jẹ́ olùṣèdá àwòrán prófílì fún àwọn ara àgbègbè DevFest. Ó ń ràn àwọn alántẹ́ lọ́wọ́ láti tẹ àwòrán síbẹ̀, mu fírẹ́ẹ̀mù DevFest, àti gba àwòrán prófílì náà síbẹ̀ tàbí pín in ní àìní láti tẹ ohun kankan síbẹ̀.
 

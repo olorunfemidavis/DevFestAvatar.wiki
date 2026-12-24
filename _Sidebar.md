@@ -32,6 +32,7 @@
 - [العربية](Home-ar)
 - [हिन्दी](Home-hi)
 - [日本語](Home-ja)
+- [한국어](Home-ko)
 - [Kiswahili](Home-sw)
 
 ## Campaign Archive

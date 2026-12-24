@@ -1,7 +1,7 @@
 # Wiki DevFestAvatar (Français)
 
 **Lire ce Wiki dans d'autres langues :**  
-[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [Kiswahili](Home-sw)
+[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
 DevFestAvatar est un créateur léger d'images de profil pour les communautés DevFest. Il aide les participants à importer une photo, choisir un cadre DevFest et télécharger ou partager leur avatar sans rien installer.
 

@@ -1,7 +1,7 @@
 # DevFestAvatar Wiki (Deutsch)
 
 **In anderen Sprachen lesen:**  
-[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [Kiswahili](Home-sw)
+[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
 DevFestAvatar ist ein leichtgewichtiger Profilbild-Ersteller für DevFest-Communities. Es hilft Teilnehmern, ein Foto hochzuladen, einen DevFest-Rahmen auszuwählen und ein sauberes Avatar herunterzuladen oder zu teilen.
 

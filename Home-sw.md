@@ -1,7 +1,7 @@
 # Wiki ya DevFestAvatar (Kiswahili)
 
 **Soma Wiki hii kwa lugha zingine:**  
-[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [Kiswahili](Home-sw)
+[English](Home) | [Español](Home-es) | [Français](Home-fr) | [Português](Home-pt) | [Èdè Yorùbá](Home-yo) | [Deutsch](Home-de) | [Türkçe](Home-tr) | [العربية](Home-ar) | [हिन्दी](Home-hi) | [日本語](Home-ja) | [한국어](Home-ko) | [Kiswahili](Home-sw)
 
 DevFestAvatar ni mtengenezaji mwepesi wa picha za profaili kwa ajili ya jamii za DevFest. Inasaidia washiriki kupakia picha, kuchagua fremu ya DevFest, na kupakua au kushiriki picha ya profaili bila kusakinisha kitu chochote.
 
