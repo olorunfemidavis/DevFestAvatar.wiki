@@ -39,7 +39,7 @@ The 2026 version is faster and works in 12 languages, but it reached far fewer p
 
 2026 counts run from the relaunch in late July to 24 December 2026.
 
-In a lab test on a simulated slow phone, the page loaded in 1.5 seconds, down from 5.3 seconds in 2025. See [2026 Campaign](2026) for the details and what comes next.
+In a lab test on a simulated slow phone, the page loaded in 1.5 seconds, down from 5.3 seconds in 2025. See [2026 Impact](2026-Impact) for the details and what comes next.
 
 ## 2025 Impact
 
