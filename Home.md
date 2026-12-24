@@ -14,7 +14,9 @@ The main repository stays focused on source code and release-critical notes. Thi
 - Source repository: https://github.com/olorunfemidavis/DevFestAvatar
 - Origin story: [Developer Story](Origin-Story)
 - Promo archive: [Public Promo References](Promo-Archive)
-- Prompt engineering article: https://olorunfemidavis.com/posts/tech/prompt-engineering-gemini-devfest-avatar/
+- 2026 results article: https://olorunfemidavis.com/blog/writing/devfest-avatar-2026-by-the-numbers/
+- 2026 rebuild article: https://olorunfemidavis.com/blog/writing/devfest-avatar-2026-rebuild/
+- Prompt engineering article: https://olorunfemidavis.com/blog/writing/prompt-engineering-gemini-devfest-avatar/
 
 ## Origin Story
 
@@ -23,6 +25,21 @@ DevFestAvatar started in 2019 from a very practical community problem: official 
 The tool was built quickly, tested with community members, deployed to Firebase, and then promoted through GDG channels. The project short link [goo.gle/devfest-avatar](https://goo.gle/devfest-avatar) also made the tool easier to share. More than 2,000 images were generated within 24 hours of the official GDG announcement.
 
 Read the fuller background in [Origin Story](Origin-Story).
+
+## 2026 Impact
+
+The 2026 version is faster and works in 12 languages, but it reached far fewer people than 2025.
+
+| Metric | 2025 | 2026 |
+| --- | ---: | ---: |
+| Total Images Generated | 14,071 | 687 |
+| Site Visits | 8,314 | 1,237 |
+| Image Uploads | 5,975 | 297 |
+| Gemini AI Avatar Creations | 3,351 | 148 |
+
+2026 counts run from the relaunch in late July to 24 December 2026.
+
+In a lab test on a simulated slow phone, the page loaded in 1.5 seconds, down from 5.3 seconds in 2025. See [2026 Campaign](2026) for the details and what comes next.
 
 ## 2025 Impact
 

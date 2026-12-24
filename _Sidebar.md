@@ -4,6 +4,7 @@
 - [Origin Story](Origin-Story)
 - [2025 Impact](2025)
 - [2026 Campaign](2026)
+- [2026 Impact](2026#campaign-stats)
 - [Promo Archive](Promo-Archive)
 - [Cultural Visual Inspiration](Cultural-Visual-Inspiration)
 
